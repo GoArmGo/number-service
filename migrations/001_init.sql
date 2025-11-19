@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS numbers (
+  id BIGSERIAL PRIMARY KEY,
+  value INTEGER NOT NULL,
+  inserted_at TIMESTAMP WITH TIME ZONE DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS idx_numbers_value ON numbers (value);
