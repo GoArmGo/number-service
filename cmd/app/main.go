@@ -16,6 +16,7 @@ import (
 	"github.com/GoArmGo/number-service/pkg/logger"
 )
 
+// main
 func main() {
 	cfg := config.Load()
 
